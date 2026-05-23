@@ -31,7 +31,7 @@ DEBUG = os.environ.get('DJANGO_DEBUG', 'True').lower() == 'true'
 
 ALLOWED_HOSTS = os.environ.get(
     'DJANGO_ALLOWED_HOSTS',
-    'localhost,127.0.0.1,.pythonanywhere.com',
+    'localhost,127.0.0.1,.pythonanywhere.com,.onrender.com',
 ).split(',')
 
 CSRF_TRUSTED_ORIGINS = [
